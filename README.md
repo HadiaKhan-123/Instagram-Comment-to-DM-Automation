@@ -3,7 +3,7 @@
 
 ## What I Built
 
-- **Two-node webhook architecture** — GET node handles Meta's hub.challenge verification, POST node handles live events
+- **Two-node webhook architecture** — GET node handles Meta's hub. Challenge verification, POST node handles live events
 - **OAuth 2.0 token flow** — built from scratch against Meta's updated auth system
 - **Nested JSON parsing** — comment text is buried at `entry[0].changes[0].value.text`; mapped manually using live webhook data
 - **ManyChat integration** — for DM delivery
